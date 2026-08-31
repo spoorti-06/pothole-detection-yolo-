@@ -1,0 +1,26 @@
+detector:
+  model_path: "best (16).pt"
+  mode: "yolo"
+  confidence_threshold: 0.40
+  iou_threshold: 0.45
+  device: "auto"
+  image_size: 960
+  frame_skip: 0
+severity:
+  low_area: 1500
+  medium_area: 6000
+  high_area: 16000
+  critical_area: 30000
+storage:
+  database_path: "outputs/potholes.db"
+  output_directory: "outputs"
+gps:
+  enabled: false
+  latitude: null
+  longitude: null
+road_score:
+  base_score: 100
+  low_penalty: 2
+  medium_penalty: 5
+  high_penalty: 10
+  critical_penalty: 20
